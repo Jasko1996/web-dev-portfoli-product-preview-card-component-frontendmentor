@@ -33,9 +33,12 @@
     background-color: white;
     border-radius: 10px;
     overflow: hidden;
+    margin-left: 20px;
+    margin-right: 20px;
    }
   .left-side{
     height: 100%;
+    ;
     
     }
   .man-img{
@@ -116,19 +119,59 @@
     font-weight: 700px;
     font-size: 16px;
     cursor: pointer;
+    transition: 0.2s;
     display: flex;
     flex-direction: row;
     justify-content: center;
     align-items: center;
     gap: 10px;
   }
+  button:active{
+    background-color:gray ;
+  }
   @media(max-width: 600px){
+    .body{
+      align-items: flex-start;
+      padding: 20px 0;
+    }
     .container{
       flex-direction: column;
-      object-fit: cover;
-      overflow: visible;
-      }
+      width: 90%;
+      height: auto;
       
+      }
+    .left-side{
+      width: 100%;
+      height: 300px;
+    }
+    .man-img{
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      border-radius: 10px 10px 0 0;
+      content: url(./images/image-product-mobile.jpg)
+    }
+    .right-side-container{
+      padding: 25px;
+    }
+    .title{
+      font-size: 14px;
+      margin-bottom: 10px;
+      margin-top: 10px;
+    }       
+    h2 {
+      font-size: 28px;
+    }
+    .description{
+      font-size: 14px;
+    }
+    .new-price{
+      font-size: 32px;
+    }
+    .add-to-cart{
+      height: 45px;
+      font-size: 14px;
+    }
   }
   </style>
 </head>
